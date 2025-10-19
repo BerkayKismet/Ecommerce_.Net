@@ -1,0 +1,5 @@
+Ocelot Gateway --> 5000
+Identity Server --> 5001
+Catalog Service --> 7001
+Images Service --> 7077
+Message Service --> 7078

@@ -1,0 +1,50 @@
+﻿@model List<ResultAboutDto>
+
+<div class="container-fluid bg-dark text-secondary mt-5 pt-3">
+    <div class="row px-xl-5 pt-3">
+        @foreach (var item in Model)
+        {
+            <div class="col-lg-6 col-md-12 mb-4">
+                <h5 class="text-info text-uppercase mb-3 font-weight-bold border-bottom border-info pb-1">Hakkımızda</h5>
+                <p class="mb-3 text-light" style="font-size: 1rem; line-height: 1.4;">Bu e-ticaret platformu, üniversite kampüslerindeki öğrenciler için ekonomik ve güvenilir alışveriş imkanı sunmak amacıyla oluşturulmuştur. İhtiyaçlarınızı uygun fiyatlarla karşılamak, güvenli ödeme yöntemleriyle alışveriş yapmanızı sağlamak ve kampüs yaşamınızı kolaylaştırmak için buradayız.</p>
+                <p class="mb-2">
+                    <i class="fa fa-map-marker-alt text-info mr-2"></i><span class="text-light">@item.Address</span>
+                </p>
+                <p class="mb-2">
+                    <i class="fa fa-envelope text-info mr-2"></i><span class="text-light">@item.Email</span>
+                </p>
+                <p class="mb-0">
+                    <i class="fa fa-phone-alt text-info mr-2"></i><span class="text-light">@item.Phone</span>
+                </p>
+            </div>
+        }
+
+        <div class="col-lg-6 col-md-12 d-flex justify-content-end">
+            <div class="col-md-4 mb-4">
+                <h5 class="text-info text-uppercase mb-3 font-weight-bold border-bottom border-info pb-1">Hesabım</h5>
+                <div class="d-flex flex-column justify-content-start">
+                    <a class="text-light mb-2" href="/Login/Index">
+                        <i class="fa fa-angle-right text-info mr-2"></i>Giriş Yap
+                    </a>
+                    <a class="text-light mb-2" href="/Register/Index/">
+                        <i class="fa fa-angle-right text-info mr-2"></i>Kayıt Ol
+                    </a>
+                    <a class="text-light" href="/User/UserLayout/Index">
+                        <i class="fa fa-angle-right text-info mr-2"></i>Hesap Detayları
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row border-top mx-xl-5 py-3" style="border-color: rgba(256, 256, 256, .1) !important;">
+        <div class="col-md-6 px-xl-0">
+            <p class="mb-md-0 text-center text-md-left text-light">
+                &copy; <a class="text-info" href="#">Domain</a>. Tüm Hakları Saklıdır. @DateTime.Now.Year | E-Kampus
+                <a class="text-info" href="https://htmlcodex.com">HTML Codex</a>
+            </p>
+        </div>
+        <div class="col-md-6 px-xl-0 text-center text-md-right">
+            <img class="img-fluid" src="~/website_uı/img/payments.png" alt="Ödeme Yöntemleri">
+        </div>
+    </div>
+</div>

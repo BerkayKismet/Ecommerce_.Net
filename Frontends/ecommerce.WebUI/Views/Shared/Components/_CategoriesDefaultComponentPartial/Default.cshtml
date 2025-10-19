@@ -1,0 +1,29 @@
+﻿@model List<ResultCategoryDto>
+
+<div class="container-fluid pt-5">
+    <h2 class="section-title position-relative text-uppercase mx-xl-5 mb-4 text-center">
+        <span class="bg-info text-white px-3 py-1">Kategoriler</span>
+    </h2>
+    <div class="row px-xl-5 pb-3">
+
+        @foreach(var item in Model)
+        {
+        <div class="col-lg-3 col-md-4 col-sm-6 pb-1">
+            <a class="text-decoration-none" href="">
+                <div class="cat-item border rounded shadow-sm d-flex align-items-center justify-content-center flex-column text-center bg-light mb-4 p-3" style="background-color: #E3F2FD;">
+                    <!-- Görsel -->
+                    <div class="overflow-hidden rounded-circle mb-3" style="width: 100px; height: 100px; background-color: #BBDEFB;">
+                        <img class="img-fluid" src="@item.ImageUrl" alt="" style="object-fit: cover;">
+                    </div>
+                    <!-- Metin -->
+                    <h6 class="text-dark mb-1">@item.CategoryName</h6>
+                    <small class="text-muted">0 Ürün</small>
+                </div>
+            </a>
+        </div>
+        } 
+
+
+       
+    </div>
+</div>
